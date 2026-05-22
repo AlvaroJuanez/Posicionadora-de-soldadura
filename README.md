@@ -1,0 +1,1 @@
+# Posicionadora-de-soldadura
